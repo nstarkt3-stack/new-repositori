@@ -3,21 +3,66 @@
 <head>
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-  <title>Viajes | Navidad + Viajes</title>
-  <link rel="stylesheet" href="styles.css" />
+  <title>✈️ Viajes de Temporada | Navidad + Viajes</title>
+  <link rel="stylesheet" href="styler.css" />
 </head>
 <body>
+  <div class="lights">
+    <span></span><span></span><span></span><span></span>
+    <span></span><span></span><span></span><span></span>
+    <span></span><span></span><span></span><span></span>
+  </div>
+
+  <div class="snow-container" aria-hidden="true">
+    <div class="snowflake">❄</div>
+    <div class="snowflake">❅</div>
+    <div class="snowflake">❆</div>
+    <div class="snowflake">❄</div>
+    <div class="snowflake">❅</div>
+    <div class="snowflake">❆</div>
+    <div class="snowflake">❄</div>
+  </div>
+
   <header>
-    <h1>Viajes</h1>
+    <h1>✈️ Rutas y Viajes 🌍</h1>
     <nav>
       <a href="index.html">Inicio</a>
       <a href="navidad.html">Navidad</a>
-      <a href="viajes.html">Viajes</a>
+      <a href="viajes.html" class="active">Viajes</a>
     </nav>
   </header>
-  <main class="container">
-    <h2>Destinos y rutas de temporada</h2>
-    <p>Itinerarios, presupuestos y recomendaciones para viajar seguro.</p>
+
+  <section class="hero">
+    <h2>🧭 Destinos inolvidables para estas fiestas 🏔️</h2>
+    <p>Elige entre paisajes nevados, ciudades llenas de luces o escapadas tranquilas para cerrar el año viajando.</p>
+  </section>
+
+  <main class="grid">
+    <article class="card viajes">
+      <div class="float-icon">🏔️❄️</div>
+      <span class="badge">Nieve y Montaña</span>
+      <h3>Pueblos Invernales</h3>
+      <p>Cabañas acogedoras, mercados navideños al aire libre y vistas panorámicas bajo las estrellas.</p>
+    </article>
+
+    <article class="card dorado">
+      <div class="float-icon">🎆🏙️</div>
+      <span class="badge">Luces y Cultura</span>
+      <h3>Ciudades Iluminadas</h3>
+      <p>Plazas principales decoradas, espectáculos de fuegos artificiales y recorridos gastronómicos nocturnos.</p>
+    </article>
+
+    <article class="card viajes">
+      <div class="float-icon">🎒🗺️</div>
+      <span class="badge">Planificación</span>
+      <h3>Consejos de Ruta</h3>
+      <p>Prepara tu itinerario con anticipación, lleva ropa abrigada por capas y guarda espacio en la maleta para recuerdos.</p>
+    </article>
   </main>
+
+  
+  <footer>
+    <p>✈️ Viajar es vivir historias nuevas cada temporada • Navidad + Viajes 🌍</p>
+  </footer>
 </body>
 </html>

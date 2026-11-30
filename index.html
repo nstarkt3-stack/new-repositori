@@ -7,31 +7,54 @@
   <link rel="stylesheet" href="styler.css" />
 </head>
 <body>
+  <div class="lights">
+    <span></span><span></span><span></span><span></span>
+    <span></span><span></span><span></span><span></span>
+    <span></span><span></span><span></span><span></span>
+  </div>
+
+  <div class="snow-container" aria-hidden="true">
+    <div class="snowflake">❄</div>
+    <div class="snowflake">❅</div>
+    <div class="snowflake">❆</div>
+    <div class="snowflake">❄</div>
+    <div class="snowflake">❅</div>
+    <div class="snowflake">❆</div>
+    <div class="snowflake">❄</div>
+  </div>
+
   <header>
-    <h1>Navidad + Viajes</h1>
+    <h1>🎄 Navidad + Viajes ✈️</h1>
     <nav>
-      <a href="index.html">Inicio</a>
+      <a href="index.html" class="active">Inicio</a>
       <a href="navidad.html">Navidad</a>
       <a href="viajes.html">Viajes</a>
     </nav>
   </header>
-  
+
+  <section class="hero">
+    <h2>✨ Tu aventura navideña comienza aquí ✨</h2>
+    <p>Elige una experiencia para explorar</p>
+  </section>
+
   <main class="grid">
-    <section class="card navidad">
-      <h2>Especial de Navidad</h2>
-      <p>Luces, cenas, reuniones familiares y planes especiales de fin de año.</p>
-      <a href="navidad.html">Ver sección Navidad</a>
+    <section class="card navidad" style="text-align: center;">
+      <div class="float-icon">🎅🎁</div>
+      <h2>Navidad</h2>
+      <p>Luces, recetas y tradiciones</p>
+      <a href="navidad.html" class="btn">Entrar</a>
     </section>
 
-    <section class="card viajes">
-      <h2>Escapadas y Viajes</h2>
-      <p>Destinos, rutas, maletas y consejos para viajar en estas fiestas.</p>
-      <a href="viajes.html">Ver sección Viajes</a>
+    <section class="card viajes" style="text-align: center;">
+      <div class="float-icon">🧳🌍</div>
+      <h2>Viajes</h2>
+      <p>Destinos y escapadas de fin de año</p>
+      <a href="viajes.html" class="btn verde">Entrar</a>
     </section>
   </main>
 
   <footer>
-    <p>Proyecto Navidad + Viajes • Git Graph &amp; GitHub Pages</p>
+    <p>🎄 Navidad + Viajes ✈️</p>
   </footer>
 </body>
 </html>
